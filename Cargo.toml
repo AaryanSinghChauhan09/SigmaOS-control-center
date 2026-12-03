@@ -2,8 +2,8 @@
 name = "sigmaos_control_center"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
-description = "SigmaOS control-center component inspired by Linux Mint / Omarchy / Arch Linux."
+license = "GPL-3.0-or-later"
+description = "SigmaOS control-center component SigmaOS-native component"
 
 [lib]
 name = "sigmaos_control_center"
