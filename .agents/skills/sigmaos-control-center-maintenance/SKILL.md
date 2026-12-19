@@ -1,6 +1,6 @@
 ---
 name: sigmaos-control-center-maintenance
-description: Maintain SigmaOS-control-center (system): Central control centre (modules discover settings)
+description: "Maintain SigmaOS-control-center (system): Central control centre (modules discover settings)"
 ---
 
 # SigmaOS-control-center Maintenance & Parity Skill
