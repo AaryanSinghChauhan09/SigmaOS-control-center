@@ -4,7 +4,7 @@ Central control centre (modules discover settings)
 
 ## Overview
 
-`SigmaOS-control-center` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-control-center` — Central control centre (modules discover settings). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
