@@ -3,7 +3,7 @@ name = "sigmaos_control_center"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS control-center component SigmaOS-native component"
+description = "Central control centre (modules discover settings)"
 
 [lib]
 name = "sigmaos_control_center"
