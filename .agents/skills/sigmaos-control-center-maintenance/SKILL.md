@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-control-center` code, tests, manifest
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 5 |
 | **Provides** | None declared |
-| **Depends on** | None declared |
+| **Depends on** | "SigmaOS-common", "SigmaOS-daemon-settings", "SigmaOS-system" |
 
 ## 2. Current Status
 
