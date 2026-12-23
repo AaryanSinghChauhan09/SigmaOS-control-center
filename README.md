@@ -1,7 +1,7 @@
 # SigmaOS-control-center
 
 - **Description:** Central control centre (modules discover settings)
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~318 non-empty LOC
 - **Tests:** `tests/` present
 - **Depends on:** `SigmaOS-common`, `SigmaOS-daemon-settings`, `SigmaOS-system`
