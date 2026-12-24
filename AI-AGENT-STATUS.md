@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~328 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore(manifest): sync contract fields, test evidence, language (2026-12-23)
+- **Last commit:** chore(cargo): add repository URL to package metadata (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
